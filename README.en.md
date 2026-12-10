@@ -33,6 +33,38 @@ Open *Platform Management* and send the following message to the management node
 
 Open the new project, check its goal, acceptance criteria, and assigned node, then start it. When a draft arrives, check each section against the criteria. If a section lacks an example, ask for that specific revision. Accept the result when it meets the criteria. To fill in your own project form, use the publish button on the workbench home page.
 
+## Project templates
+
+Each ZIP contains a project goal, acceptance criteria, and team roles. Before publishing, match the roles to your available nodes. For software projects, update the example repository, branch, and file paths, and check the repository access and credential-sharing settings.
+
+| Template (ZIP) | Agent slots | How the team works |
+| --- | ---: | --- |
+| [Platform management](template/平台管理.beecrew-template.zip) | 1 | A management node adds local nodes or publishes projects with your authorization. |
+| [Software project review](template/软件项目评审.beecrew-template.zip) | 10 | The lead assigns one module at a time to each engineer and combines their findings into a report on bugs and design issues. |
+| [Fixes from a review report](template/依据评审文件修改软件项目.beecrew-template.zip) | 5 | The lead assigns P1 findings from an existing report. Engineers submit a plan for review before making each fix. The team accounts for every finding as fixed or deferred. |
+| [Software improvements from a prompt](template/依据提示改进优化软件.beecrew-template.zip) | 4 | Start with a feature request or bug report. An engineer submits a plan for review, implements the approved changes, and submits the code to GitHub after code review. |
+| [Executive office](template/总裁办公室.beecrew-template%20%281%29.zip) | 8 | An office director breaks down the sponsor’s request, assigns work to specialists in product, engineering, design, and law, and reviews their contributions before reporting back. |
+| [Dou Dizhu](template/斗地主游戏.beecrew-template.zip) | 4 | A referee runs a round of the card game. Three players bid and play, with the landlord facing the other two players. |
+| [Mafia](template/杀人游戏.beecrew-template.zip) | 7 | A moderator assigns secret roles to six players and leads night actions, daytime discussion, and voting until one side wins. |
+
+## Example screenshots
+
+### Executive office
+
+![Collaboration log for the director and office team](example/boss.png)
+
+### Dou Dizhu
+
+![Referee’s record of game results and scores](example/doudizhu.png)
+
+### Mafia
+
+![Messages from a moderator-led game of Mafia](example/sharenyouxi.png)
+
+### Legendre’s conjecture
+
+![Team activity log for a project exploring Legendre’s conjecture](example/Legendre%27s%20conjecture.png)
+
 ## Everyday use
 
 - **Start again.** Open a new terminal and run `beecrew-start` from any directory, or open the launcher in the `bin` folder under your personal data directory. It starts the workbench, reconnects your configured local nodes, and reopens the existing *Platform Management* project. You can move the extracted ZIP contents after installation.
