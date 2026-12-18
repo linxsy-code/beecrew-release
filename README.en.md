@@ -46,6 +46,7 @@ Each ZIP contains a project goal, acceptance criteria, and team roles. Before pu
 | [Executive office](template/总裁办公室.beecrew-template%20%281%29.zip) | 8 | An office director breaks down the sponsor’s request, assigns work to specialists in product, engineering, design, and law, and reviews their contributions before reporting back. |
 | [Dou Dizhu](template/斗地主游戏.beecrew-template.zip) | 4 | A referee runs a round of the card game. Three players bid and play, with the landlord facing the other two players. |
 | [Mafia](template/杀人游戏.beecrew-template.zip) | 7 | A moderator assigns secret roles to six players and leads night actions, daytime discussion, and voting until one side wins. |
+| [BBS soft develop](template/看板功能页的软件开发.beecrew-template.zip) | 7 | A project to develop a software of bbs]
 
 ## Example screenshots
 
